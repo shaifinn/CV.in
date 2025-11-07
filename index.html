@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaifin Chauhan - Aspiring Web Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for print media (PDF download) */
+        @media print {
+            body {
+                /* Set a white background for clean printing */
+                background-color: #fff; 
+            }
+            /* Hide the download button when printing */
+            #download-button-container {
+                display: none;
+            }
+            /* Ensure the main container takes full width for A4 paper */
+            #resume-container {
+                max-width: none;
+                padding: 0;
+                margin: 0;
+                box-shadow: none;
+                border: none;
+            }
+            /* Make sure text is black for printing */
+            .text-gray-700, .text-gray-900 {
+                color: #000 !important;
+            }
+        }
+        
+        /* Set default font to Inter, as required */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Utility class for section titles */
+        .section-title {
+            @apply text-xl font-bold uppercase tracking-widest border-b-2 border-indigo-600 pb-1 mb-3 text-gray-900;
+        }
+
+        /* Utility class for list items (skills, etc.) */
+        .list-item {
+            @apply list-disc ml-6 text-gray-700 text-sm;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 flex flex-col items-center p-4 sm:p-8">
+
+    <!-- Download Button Container -->
+    <div id="download-button-container" class="w-full max-w-4xl mb-6 flex justify-end">
+        <button onclick="window.print()" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 px-6 rounded-lg shadow-md transition duration-300 transform hover:scale-105">
+            Download PDF
+        </button>
+    </div>
+
+    <!-- Main Resume Container -->
+    <div id="resume-container" class="bg-white w-full max-w-4xl rounded-xl shadow-2xl p-6 sm:p-10 border border-gray-100">
+
+        <!-- Header: Name and Contact Info -->
+        <header class="mb-6">
+            <h1 class="text-4xl font-extrabold text-indigo-800 tracking-tight">SHAIFIN CHAUHAN</h1>
+            <div class="text-sm mt-1 flex flex-wrap gap-x-4 gap-y-1 text-gray-600">
+                <span>shaifinchauhan72@gmail.com</span>
+                <span class="hidden sm:inline">|</span>
+                <a href="https://www.linkedin.com/in/shaifin-chauhan-aaa871336?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="text-indigo-600 hover:text-indigo-800 transition duration-150">LinkedIn Profile</a>
+                <span class="hidden sm:inline">|</span>
+                <!-- Added a link to your GitHub to showcase code -->
+                <a href="https://github.com/shaifinn" target="_blank" class="text-indigo-600 hover:text-indigo-800 transition duration-150">GitHub Portfolio</a>
+            </div>
+        </header>
+
+        <!-- Objective Section -->
+        <section class="mb-6">
+            <h2 class="section-title">OBJECTIVE</h2>
+            <p class="text-gray-700 text-sm">
+                Highly motivated and adaptable Computer Application student seeking an entry-level position in web development where foundational skills in HTML, CSS, JavaScript, and Responsive Design can be utilized to build and maintain user-friendly interfaces. Eager to contribute to a collaborative team environment and grow professionally.
+            </p>
+        </section>
+
+        <!-- Education Section -->
+        <section class="mb-6">
+            <h2 class="section-title">EDUCATION & ACADEMIC QUALIFICATIONS</h2>
+            <div class="space-y-3">
+                
+                <!-- BCA -->
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="font-semibold text-gray-900">Bachelor of Computer Application (BCA)</h3>
+                        <p class="text-sm text-gray-700">Saurashtra University</p>
+                    </div>
+                    <p class="text-sm font-medium text-gray-600 text-right">Expected 2027</p>
+                </div>
+
+                <!-- 12th Standard -->
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="font-semibold text-gray-900">12th Standard (HSC - Commerce)</h3>
+                        <p class="text-sm text-gray-700">Gyan Sarita Vidhyalay, GSE BOARD</p>
+                        <p class="text-xs text-gray-600">Score: 87.14%</p>
+                    </div>
+                    <p class="text-sm font-medium text-gray-600 text-right">2024</p>
+                </div>
+
+                <!-- 10th Standard -->
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="font-semibold text-gray-900">10th Standard (SSC)</h3>
+                        <p class="text-sm text-gray-700">Gyan Sarita Vidhyalay, GSE BOARD</p>
+                        <p class="text-xs text-gray-600">Score: 79%</p>
+                    </div>
+                    <p class="text-sm font-medium text-gray-600 text-right">2022</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="mb-6">
+            <h2 class="section-title">SKILLS</h2>
+            <div class="grid sm:grid-cols-3 gap-4 text-sm">
+                <div>
+                    <p class="font-medium text-gray-800">Programming & Web Technologies:</p>
+                    <p class="text-gray-700">C Programming, HTML, CSS, JavaScript, Tailwind CSS, Responsive Web Design.</p>
+                </div>
+                <div>
+                    <p class="font-medium text-gray-800">Tools & Foundations:</p>
+                    <p class="text-gray-700">Data Structures & Algorithms (Beginner), DBMS (MySQL Basics), Git & GitHub, Debugging, MS Office Suite.</p>
+                </div>
+                <div>
+                    <p class="font-medium text-gray-800">Soft Skills:</p>
+                    <p class="text-gray-700">Strong Communication, Team Collaboration, Time Management, Fast Learner, Adaptability, Leadership Qualities, Critical Thinking.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Projects Section (Replaces Experience for a fresher) -->
+        <section class="mb-6">
+            <h2 class="section-title">PERSONAL PROJECTS</h2>
+            <div class="space-y-4">
+                
+                <!-- Project 1: Personal Information/Portfolio Site -->
+                <div>
+                    <h3 class="font-bold text-gray-900 mb-1">
+                        Personal Portfolio Website 
+                        <a href="https://shaifinn.github.io/Personal-Information-/" target="_blank" class="text-xs text-indigo-600 hover:underline font-normal">(View Live)</a>
+                    </h3>
+                    <ul class="list-disc ml-6 space-y-1">
+                        <li class="list-item">Designed and implemented a professional responsive website to showcase personal skills, education, and projects using clean HTML and CSS.</li>
+                        <li class="list-item">Demonstrated attention to detail in layout and typography, ensuring a high-quality user experience across all device sizes.</li>
+                    </ul>
+                </div>
+
+                <!-- Project 2: Event Management Site -->
+                <div>
+                    <h3 class="font-bold text-gray-900 mb-1">
+                        Event Hosting For local friends
+                        <a href="https://shaifinn.github.io/Event.in/" target="_blank" class="text-xs text-indigo-600 hover:underline font-normal">(View Live)</a>
+                    </h3>
+                    <ul class="list-disc ml-6 space-y-1">
+                        <li class="list-item">Created a full responsive Event Listing website (HTML/CSS/JS) to showcase upcoming & past events with interactive cards and contact form.</li>
+                        <li class="list-item">Focused on contemporary UI/UX best practices, including clear calls-to-action and intuitive information architecture.</li>
+                    </ul>
+                </div>
+                
+                <!-- Project 3: Chauhan Landing Page -->
+                <div>
+                    <h3 class="font-bold text-gray-900 mb-1">
+                        Chauhann E-Commerce Template
+                        <a href="https://shaifinn.github.io/chauhann/" target="_blank" class="text-xs text-indigo-600 hover:underline font-normal">(View Live)</a>
+                    </h3>
+                    <ul class="list-disc ml-6 space-y-1">
+                        <li class="list-item">Created a flexible landing page template for an e-commerce concept, using CSS Flexbox/Grid for complex alignment and layout structures.</li>
+                        <li class="list-item">Practiced version control using Git and GitHub throughout the development process to manage iterative changes effectively.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Extra-Curricular Activities -->
+        <section>
+            <h2 class="section-title">EXTRA-CURRICULAR ACTIVITIES</h2>
+            <ul class="list-disc ml-6 space-y-1">
+                <li class="list-item">Actively pursuing self-learning through online courses and tutorials to advance knowledge in JavaScript frameworks (e.g., React/Angular).</li>
+                <li class="list-item">Dedicated time to practicing Data Structures and Algorithms to build a strong foundation in core computer science principles.</li>
+                <li class="list-item">Engaging in GitHub community to learn from open-source projects and enhance coding standards.</li>
+            </ul>
+        </section>
+
+    </div>
+    
+    <script>
+        // Custom Font Loading for better compatibility
+        document.addEventListener('DOMContentLoaded', () => {
+            const link = document.createElement('link');
+            link.href = 'https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap';
+            link.rel = 'stylesheet';
+            document.head.appendChild(link);
+        });
+
+        // The window.print() function handles the "download" functionality by opening the print dialog,
+        // which allows the user to save the page as a PDF using the browser's built-in print-to-PDF feature.
+    </script>
+</body>
+</html>
+
